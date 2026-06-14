@@ -3,11 +3,12 @@ import { buildChallenges } from "../data";
 import { ChallengeCard } from "../types";
 import { Hammer, ChevronDown, Cpu, AlertTriangle } from "lucide-react";
 
-// Brand logos (Simple Icons CDN — brand-colored SVGs), keyed by challenge id
+// Brand logos (Simple Icons, vendored locally), keyed by challenge id
+const BASE = import.meta.env.BASE_URL;
 const BRAND_LOGOS: Record<string, string> = {
-  "duolingo-tutor": "/logos/duolingo.svg",
-  "spotify-ai-dj": "/logos/spotify.svg",
-  "gmail-compose": "/logos/gmail.svg",
+  "duolingo-tutor": `${BASE}logos/duolingo.svg`,
+  "spotify-ai-dj": `${BASE}logos/spotify.svg`,
+  "gmail-compose": `${BASE}logos/gmail.svg`,
 };
 
 export default function BuildSection() {

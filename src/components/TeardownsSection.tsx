@@ -4,11 +4,12 @@ import { TeardownProduct, NodeHotspot } from "../types";
 import { Info, Sparkles, Orbit, Server, HelpCircle, ArrowRight } from "lucide-react";
 import { motion, AnimatePresence } from "motion/react";
 
-// Brand logos (Simple Icons CDN — brand-colored SVGs), keyed by teardown product id
+// Brand logos (Simple Icons, vendored locally), keyed by teardown product id
+const BASE = import.meta.env.BASE_URL;
 const BRAND_LOGOS: Record<string, string> = {
-  "stripe-radar": "/logos/stripe.svg",
-  "google-overviews": "/logos/google.svg",
-  "whatsapp-meta": "/logos/whatsapp.svg",
+  "stripe-radar": `${BASE}logos/stripe.svg`,
+  "google-overviews": `${BASE}logos/google.svg`,
+  "whatsapp-meta": `${BASE}logos/whatsapp.svg`,
 };
 
 export default function TeardownsSection() {

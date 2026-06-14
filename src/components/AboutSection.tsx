@@ -1,7 +1,7 @@
 import React from "react";
 import { Award, Linkedin, Mail } from "lucide-react";
 
-const AVISHAY_PHOTO = "/img/avishay.png";
+const AVISHAY_PHOTO = `${import.meta.env.BASE_URL}img/avishay.png`;
 const LINKEDIN_URL = "https://www.linkedin.com/in/avishay-meron/";
 const CONTACT_MAILTO =
   "mailto:office@amconsultingai.com?subject=Request%20for%20a%20tailored%20keynote/workshop";

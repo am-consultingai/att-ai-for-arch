@@ -3,8 +3,11 @@ import react from '@vitejs/plugin-react';
 import path from 'path';
 import {defineConfig} from 'vite';
 
-export default defineConfig(() => {
+export default defineConfig(({command}) => {
   return {
+    // Project page is served from /att-ai-for-arch/ on GitHub Pages.
+    // Keep dev/preview at root for convenience.
+    base: command === 'build' ? '/att-ai-for-arch/' : '/',
     plugins: [react(), tailwindcss()],
     resolve: {
       alias: {

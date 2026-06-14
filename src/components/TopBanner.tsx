@@ -1,7 +1,8 @@
 import React from "react";
 
-const AM_LOGO = "/img/am-logo.png";
-const ATT_LOGO = "/img/att.png";
+const BASE = import.meta.env.BASE_URL;
+const AM_LOGO = `${BASE}img/am-logo.png`;
+const ATT_LOGO = `${BASE}img/att.png`;
 const AM_URL = "https://www.amconsultingai.com";
 
 // Mirrors the floating vertical rail's three beats → first section of each

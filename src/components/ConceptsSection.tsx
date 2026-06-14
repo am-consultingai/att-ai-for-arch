@@ -86,7 +86,7 @@ export default function ConceptsSection() {
             {[...SERVICE_LOGOS, ...SERVICE_LOGOS].map(([slug, name], i) => (
               <div key={`${slug}-${i}`} className="flex items-center gap-2.5 shrink-0 opacity-80">
                 <img
-                  src={`/logos/${slug}.svg`}
+                  src={`${import.meta.env.BASE_URL}logos/${slug}.svg`}
                   alt={`${name} logo`}
                   className="h-7 w-7 object-contain"
                 />
