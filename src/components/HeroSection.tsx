@@ -21,7 +21,7 @@ export default function HeroSection() {
   return (
     <section
       id="hero"
-      className="relative min-h-screen flex flex-col justify-center items-center px-4 md:px-12 lg:px-24 xl:pl-36 overflow-hidden pt-24 pb-16 border-b border-slate-900"
+      className="relative min-h-screen flex flex-col justify-center items-start px-4 md:px-12 lg:px-24 xl:pl-36 overflow-hidden pt-24 pb-16 border-b border-slate-900"
     >
       {/* Decorative architectural background lines */}
       <div className="absolute inset-0 bg-[linear-gradient(to_right,#141923_1px,transparent_1px),linear-gradient(to_bottom,#141923_1px,transparent_1px)] bg-[size:4rem_4rem] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_40%,#000_70%,transparent_100%)] opacity-30 z-0" />

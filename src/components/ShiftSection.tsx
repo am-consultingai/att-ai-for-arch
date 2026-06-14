@@ -17,7 +17,7 @@ export default function ShiftSection() {
       id="shift"
       className="py-24 px-4 md:px-12 lg:px-24 xl:pl-36 bg-slate-900/40 border-b border-slate-900 select-none"
     >
-      <div className="max-w-7xl mx-auto flex flex-col space-y-12">
+      <div className="max-w-7xl flex flex-col space-y-12">
         
         {/* Headings */}
         <div className="text-left space-y-4 max-w-3xl">

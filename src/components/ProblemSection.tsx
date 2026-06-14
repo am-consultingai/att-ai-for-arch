@@ -44,7 +44,7 @@ export default function ProblemSection() {
       ref={sectionRef}
       className="py-24 px-4 md:px-12 lg:px-24 xl:pl-36 bg-slate-950/70 border-b border-slate-900"
     >
-      <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+      <div className="max-w-7xl grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
         
         {/* Left column: Compelling narrative copy */}
         <div className="lg:col-span-6 flex flex-col space-y-6 text-left">

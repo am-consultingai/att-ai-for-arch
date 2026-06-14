@@ -9,7 +9,7 @@ const CONTACT_MAILTO =
 export default function AboutSection() {
   return (
     <footer id="author" className="bg-[#070b13] pt-24 pb-16 px-4 md:px-12 lg:px-24 xl:pl-36 text-left border-t border-slate-900">
-      <div className="max-w-7xl mx-auto flex flex-col space-y-16">
+      <div className="max-w-7xl flex flex-col space-y-16">
 
         {/* About the Author */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">

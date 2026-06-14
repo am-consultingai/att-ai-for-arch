@@ -40,7 +40,7 @@ export default function WhoForSection() {
       id="who-is-for"
       className="py-24 px-4 md:px-12 lg:px-24 xl:pl-36 bg-slate-900/40 border-b border-slate-900 text-left"
     >
-      <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+      <div className="max-w-7xl grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
         {/* Text panel */}
         <div className="lg:col-span-6 space-y-6">
           <div className="inline-flex items-center gap-2 text-cyan-300 font-mono text-sm uppercase tracking-widest font-semibold">

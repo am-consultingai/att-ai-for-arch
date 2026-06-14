@@ -33,7 +33,7 @@ export default function TeardownsSection() {
       id="teardowns"
       className="py-24 px-4 md:px-12 lg:px-24 xl:pl-36 bg-[#090d16] border-b border-slate-900 overflow-hidden"
     >
-      <div className="max-w-7xl mx-auto flex flex-col space-y-12">
+      <div className="max-w-7xl flex flex-col space-y-12">
         
         {/* Section Header */}
         <div className="text-left max-w-3xl space-y-4">
